@@ -10,7 +10,7 @@ CA at different levels execute different rule sets, at different paces. Each CA 
 
 These interactions are replicated between successive levels, until reaching the topmost level which only executes static rules. 
 
-Wiki organisation:
+**Wiki organisation:**
 * [videos](https://github.com/adadiaconescu/hca/wiki/videos)
 * [data](https://github.com/adadiaconescu/hca/wiki/data)
 
