@@ -10,8 +10,10 @@ CA at different levels execute different rule sets, at different paces. Each CA 
 
 These interactions are replicated between successive levels, until reaching the topmost level which only executes static rules. 
 
+CA execute in parallel, with aggregate states and adaptation control travelling bottom-up and top-down through the HCA levels.
+
 **Wiki organisation:**
 * [videos](https://github.com/adadiaconescu/hca/wiki/videos)
 * [data](https://github.com/adadiaconescu/hca/wiki/data)
 
-CA execute in parallel, with aggregate states and adaptation control travelling bottom-up and top-down through the HCA levels.
+
